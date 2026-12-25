@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nerthra Turns Two! 🐝</title>
+<style>
+  :root {
+    --honey: #f6c84b;
+    --butter: #fff7dc;
+    --cream: #fffdf5;
+    --brown: #654321;
+    --pink: #f8dce4;
+    --sage: #dce8cf;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    color: var(--brown);
+    font-family: Georgia, "Times New Roman", serif;
+    background:
+      radial-gradient(circle at 12% 12%, rgba(246,200,75,.20) 0 3px, transparent 4px),
+      radial-gradient(circle at 85% 28%, rgba(248,220,228,.7) 0 5px, transparent 6px),
+      var(--cream);
+    background-size: 38px 38px, 54px 54px, auto;
+    overflow-x: hidden;
+  }
+  .page { width: min(100%, 760px); margin: auto; padding: 22px 18px 70px; }
+  .hero {
+    min-height: 94vh; display: grid; place-items: center; text-align: center;
+    position: relative; padding: 55px 18px 40px;
+  }
+  .hero-card {
+    width: 100%; padding: clamp(30px, 7vw, 58px) 22px;
+    border: 2px solid #f1d47d; border-radius: 34px;
+    background: rgba(255,253,245,.92);
+    box-shadow: 0 16px 45px rgba(116,81,23,.10);
+    position: relative;
+  }
+  .eyebrow { text-transform: uppercase; letter-spacing: .18em; font: 700 11px Arial,sans-serif; color: #a17a28; }
+  h1 { font-size: clamp(2.3rem, 8vw, 4.3rem); line-height: 1.05; margin: 18px 0 12px; color: #80551d; }
+  .name { font-size: clamp(2.7rem, 10vw, 5rem); color: #d49b22; margin: 8px 0; font-weight: bold; }
+  .subtitle { font-size: clamp(1rem, 3vw, 1.25rem); line-height: 1.7; margin: 14px auto; max-width: 470px; }
+  .bee { font-size: 2.6rem; display: inline-block; animation: bob 2.5s ease-in-out infinite; }
+  .tiny { font-size: 1.35rem; }
+  .scroll-note { margin-top: 28px; font: 12px Arial,sans-serif; letter-spacing: .13em; color: #9c7a3e; }
+  .scroll-note span { display: block; font-size: 22px; margin-top: 7px; animation: nudge 1.5s infinite; }
+  .float { position: absolute; opacity: .85; pointer-events: none; }
+  .f1 { top: 9%; left: 5%; font-size: 2rem; }
+  .f2 { top: 17%; right: 5%; font-size: 1.7rem; }
+  .f3 { bottom: 9%; left: 7%; font-size: 1.6rem; }
+  .f4 { bottom: 12%; right: 7%; font-size: 2rem; }
+  section {
+    margin: 26px 0; padding: clamp(28px, 6vw, 46px) 22px;
+    border-radius: 28px; text-align: center;
+    background: #fff8e6; border: 1px solid #f0dfad;
+    box-shadow: 0 10px 30px rgba(116,81,23,.07);
+  }
+  section:nth-of-type(2) { background: #fff1f3; border-color: #f2d5dc; }
+  section:nth-of-type(3) { background: #f1f6e9; border-color: #dce8cf; }
+  h2 { font-size: clamp(1.8rem, 6vw, 2.7rem); margin: 0 0 14px; }
+  .section-kicker { font: 700 10px Arial,sans-serif; letter-spacing: .2em; text-transform: uppercase; color: #a17a28; margin-bottom: 12px; }
+  .details { display: grid; gap: 13px; max-width: 440px; margin: 25px auto 0; }
+  .detail { padding: 15px; border-radius: 16px; background: rgba(255,255,255,.7); font-size: 1.08rem; line-height: 1.5; }
+  .detail strong { display: block; font: 700 11px Arial,sans-serif; letter-spacing: .15em; text-transform: uppercase; color: #a17a28; margin-bottom: 5px; }
+  .parents { font-size: 1.2rem; line-height: 1.8; margin-top: 20px; }
+  .parents b { color: #b67d19; font-size: 1.35rem; }
+  .closing { font-size: 1.12rem; line-height: 1.8; max-width: 490px; margin: 18px auto 0; }
+  footer { text-align: center; padding: 26px 10px 0; color: #98763d; font-size: .95rem; }
+  /* Keep all invitation details visible even if a browser blocks scripts. */
+  .reveal { opacity: 1; transform: none; }
+  /* Add the reveal effect only when the browser supports scroll-driven animations. */
+  @supports (animation-timeline: view()) {
+    .reveal {
+      animation: rise-in linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 45%;
+    }
+  }
+  @keyframes rise-in {
+    from { opacity: .35; transform: translateY(38px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes bob { 0%,100% { transform: translateY(0) rotate(-5deg); } 50% { transform: translateY(-9px) rotate(5deg); } }
+  @keyframes nudge { 0%,100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
+    .reveal { opacity: 1; transform: none; }
+  }
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <span class="float f1">🌼</span><span class="float f2">🦋</span>
+    <span class="float f3">✨</span><span class="float f4">🌸</span>
+    <div class="hero-card">
+      <div class="bee">🐝</div>
+      <div class="eyebrow">A little celebration full of love</div>
+      <h1>Our Little Bee<br>Turns TWO!</h1>
+      <p class="subtitle">Two sweet years of giggles, cuddles and sunshine…</p>
+      <div class="name">Nerthra</div>
+      <div class="tiny">🌼 💛 🎂 💛 🌼</div>
+      <p class="subtitle">You’re invited to celebrate our little honeybee’s second birthday!</p>
+      <div class="scroll-note">SCROLL DOWN FOR THE SWEET DETAILS<span>⌄</span></div>
+    </div>
+  </header>
+
+  <section class="reveal">
+    <div class="section-kicker">With love from</div>
+    <h2>Mithuram<br>&amp; Thushany</h2>
+    <div class="parents">Joyfully invite you to celebrate<br>their daughter’s 2nd birthday.</div>
+    <p class="closing">Come share a lovely evening filled with little smiles, happy moments and sweet memories — followed by dinner. 🧁</p>
+  </section>
+
+  <section class="reveal">
+    <div class="section-kicker">Save the date</div>
+    <h2>Let’s Celebrate!</h2>
+    <div class="details">
+      <div class="detail"><strong>📅 Date</strong>Monday, 28 December 2026</div>
+      <div class="detail"><strong>⏰ Time</strong>6:00 PM onwards</div>
+      <div class="detail"><strong>📍 Venue</strong>Thamiraparani Hall<br>Nelliady</div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="bee">🐝</div>
+    <h2>Sweet wishes welcome!</h2>
+    <p class="closing">Your presence and blessings will make Nerthra’s special day even more magical. We can’t wait to celebrate with you! 💛</p>
+    <div class="tiny" style="margin-top:22px">🌼 🦋 ✨ 🐝 ✨ 🦋 🌼</div>
+  </section>
+
+  <footer class="reveal">With love,<br><strong>Nerthra &amp; family</strong> 💛</footer>
+</main>
+
+</body>
+</html>
